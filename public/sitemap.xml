@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!--
+    ARCHON Mastering Edition | XYP3RN Tech
+    Configure VITE_SITE_URL at build time to populate your canonical production origin automatically.
+  -->
+  <url>
+    <loc>__ARCHON_SITE_ORIGIN__/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>

@@ -1,0 +1,143 @@
+/* ==========================================================================
+   ARCHON SCROLLCRAFT — Centralized Visual Design Tokens
+   Brand Lock: XYP3RN Tech / ARCHON Mastering Edition
+   ========================================================================== */
+
+:root {
+  /* Core Brand Palette */
+  --color-gold-signal: #FACD68;
+  --color-metallic-amber: #D9A441;
+  --color-gold-highlight: #FDE3A7;
+  --color-obsidian: #090909;
+  --color-obsidian-soft: #0D0D0F;
+  --color-charcoal-deep: #111113;
+  --color-surface-deep: #0B0B0D;
+  --color-surface-elevated: #171717;
+  --color-surface-raised: #1F1F22;
+  --color-spectrum-cyan: #00C8D8;
+  --color-signal-alert: #E85C4A;
+  --color-text-primary: #F2F0E9;
+  --color-text-muted: rgba(242, 240, 233, 0.78);
+  --color-text-secondary: #929292;
+  --color-text-tertiary: #8C8C8C;
+
+  /* Five Architectural Surface Levels */
+  --surface-canvas: #090909;
+  --surface-canvas-gradient: radial-gradient(
+      ellipse 80% 45% at 50% 0%,
+      rgba(34, 32, 28, 0.36) 0%,
+      rgba(9, 9, 9, 0) 70%
+    ),
+    linear-gradient(180deg, #090909 0%, #0C0C0E 50%, #090909 100%);
+  --surface-elevated-panel: linear-gradient(
+    180deg,
+    rgba(25, 25, 27, 0.96) 0%,
+    rgba(16, 16, 18, 0.98) 100%
+  );
+  --surface-recessed-panel: #0B0B0D;
+  --surface-glass-panel: rgba(18, 18, 20, 0.78);
+  --surface-floating-panel: linear-gradient(
+    180deg,
+    rgba(26, 26, 29, 0.92) 0%,
+    rgba(13, 13, 15, 0.98) 100%
+  );
+
+  /* Metallic Borders & Hairlines */
+  --border-hairline: rgba(242, 240, 233, 0.08);
+  --border-subtle: rgba(242, 240, 233, 0.1);
+  --border-metallic: rgba(242, 240, 233, 0.14);
+  --border-metallic-top: rgba(242, 240, 233, 0.18);
+  --border-metallic-gold: rgba(250, 205, 104, 0.42);
+  --border-metallic-gold-strong: rgba(250, 205, 104, 0.72);
+  --border-cyan-subtle: rgba(0, 200, 216, 0.3);
+
+  /* Subtle Engineered Lighting & Elevation */
+  --tint-gold-subtle: rgba(250, 205, 104, 0.08);
+  --tint-gold-active: rgba(250, 205, 104, 0.15);
+  --tint-cyan-subtle: rgba(0, 200, 216, 0.1);
+  --glow-gold-subtle: 0 0 24px rgba(250, 205, 104, 0.12);
+  --glow-gold-focus: 0 0 0 1px rgba(250, 205, 104, 0.48), 0 0 28px rgba(250, 205, 104, 0.16);
+  --glow-cyan-signal: 0 0 18px rgba(0, 200, 216, 0.18);
+  --shadow-elevated: 0 14px 36px rgba(0, 0, 0, 0.48);
+  --shadow-deep: 0 24px 64px rgba(0, 0, 0, 0.65);
+  --shadow-floating: 0 28px 72px rgba(0, 0, 0, 0.72), 0 1px 0 rgba(255, 255, 255, 0.06) inset;
+
+  /* Typography Families */
+  --font-display: 'Unbounded', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Radii */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  /* Motion Timing */
+  --ease-cinematic: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 150ms;
+  --duration-base: 240ms;
+  --duration-slow: 420ms;
+
+  /* Desktop-First Spatial & Negative Space Scale (>= 1200px) */
+  --container-max: 1320px;
+  --container-narrow: 960px;
+  --container-wide: 1440px;
+  --header-height: 68px;
+  --gutter-x: 2.5rem;
+  --space-section-sm: 5.5rem;
+  --space-section-md: 8.5rem;
+  --space-section-lg: 11rem;
+  --space-stack-section: 3.5rem;
+  --space-grid-gap: 2.5rem;
+  --glass-blur: 14px;
+}
+
+/* Large Desktop Expansion (>= 1536px) */
+@media (min-width: 1536px) {
+  :root {
+    --container-max: 1380px;
+    --gutter-x: 3rem;
+  }
+}
+
+/* Tablet & Compact Laptop Rules (768px – 1199px) */
+@media (max-width: 1199px) {
+  :root {
+    --header-height: 64px;
+    --gutter-x: 2rem;
+    --space-section-sm: 4.25rem;
+    --space-section-md: 5.75rem;
+    --space-section-lg: 7rem;
+    --space-stack-section: 2.5rem;
+    --space-grid-gap: 1.75rem;
+    --glass-blur: 10px;
+  }
+}
+
+/* Mobile Portrait Rules (<= 767px) — prioritize readability, direct access & lightweight rendering */
+@media (max-width: 767px) {
+  :root {
+    --header-height: 60px;
+    --gutter-x: 1.125rem;
+    --space-section-sm: 3.25rem;
+    --space-section-md: 4.25rem;
+    --space-section-lg: 5rem;
+    --space-stack-section: 1.75rem;
+    --space-grid-gap: 1.35rem;
+    --glass-blur: 6px;
+  }
+}
+
+/* Mobile Landscape / Short Viewport Safeguards */
+@media (max-height: 540px) and (orientation: landscape) {
+  :root {
+    --header-height: 54px;
+    --gutter-x: 1.5rem;
+    --space-section-sm: 2.5rem;
+    --space-section-md: 3.25rem;
+    --space-section-lg: 3.75rem;
+    --space-stack-section: 1.5rem;
+  }
+}
+

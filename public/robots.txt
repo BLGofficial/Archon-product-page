@@ -1,0 +1,8 @@
+# ARCHON Mastering Edition | XYP3RN Tech
+# Search engine crawler configuration
+
+User-agent: *
+Allow: /
+
+# Update with the canonical production domain when deployed to a custom domain:
+Sitemap: /sitemap.xml

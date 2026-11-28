@@ -1,0 +1,6 @@
+{
+  "name": "ARCHON Mastering Edition — XYP3RN Tech",
+  "description": "ARCHON Mastering Edition by XYP3RN Tech — A precision five-module VST3 audio mastering plugin featuring Parametric EQ, Dynamics, Harmonics, Stereo Imaging, and Limiter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

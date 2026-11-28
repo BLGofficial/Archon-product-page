@@ -1,0 +1,152 @@
+/* ==========================================================================
+   ARCHON SCROLLCRAFT — Engineered Surface Levels, Borders & Layout Utilities
+   ========================================================================== */
+
+/* Surface Level 0: Obsidian Canvas with subtle charcoal gradient */
+.archon-canvas {
+  background-color: var(--surface-canvas);
+  background-image: var(--surface-canvas-gradient);
+}
+
+/* Surface Level 1: Elevated Black Hardware Panel */
+.archon-surface-elevated {
+  background: var(--surface-elevated-panel);
+  border: 1px solid var(--border-hairline);
+  box-shadow: var(--shadow-elevated);
+}
+
+/* Surface Level 1B: Recessed Technical Well */
+.archon-surface-recessed {
+  background-color: var(--surface-recessed-panel);
+  border: 1px solid var(--border-hairline);
+}
+
+/* Surface Level 2: Restrained Optical Glass Interface Surface */
+.archon-surface-glass {
+  background-color: var(--surface-glass-panel);
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  border: 1px solid var(--border-metallic);
+}
+
+/* Surface Level 3: Floating Hardware Interface Panel with top metallic specular edge */
+.archon-surface-floating {
+  position: relative;
+  background: var(--surface-floating-panel);
+  border: 1px solid var(--border-metallic);
+  box-shadow: var(--shadow-floating);
+}
+
+.archon-surface-floating::before {
+  content: '';
+  position: absolute;
+  inset: 0 12% auto 12%;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--border-metallic-gold) 50%,
+    transparent 100%
+  );
+  pointer-events: none;
+}
+
+/* Metallic Borders & Subtle Gold Illumination */
+.archon-border-metallic {
+  border: 1px solid var(--border-metallic);
+}
+
+.archon-border-gold {
+  border: 1px solid var(--border-metallic-gold);
+}
+
+.archon-gold-fill {
+  background: linear-gradient(
+    135deg,
+    var(--color-gold-signal) 0%,
+    var(--color-metallic-amber) 100%
+  );
+}
+
+.archon-gold-illuminated {
+  border-color: var(--border-metallic-gold);
+  box-shadow: var(--glow-gold-subtle);
+}
+
+.archon-hairline {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--border-metallic-gold) 50%,
+    transparent 100%
+  );
+}
+
+.archon-hairline-subtle {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    var(--border-metallic) 0%,
+    var(--border-hairline) 75%,
+    transparent 100%
+  );
+}
+
+/* Subtle Architectural Calibration Grid */
+.archon-grid-surface {
+  background-image:
+    linear-gradient(to right, rgba(242, 240, 233, 0.028) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(242, 240, 233, 0.028) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Responsive Section Vertical Rhythm */
+.section-pad-sm {
+  padding-block: var(--space-section-sm);
+}
+
+.section-pad-md {
+  padding-block: var(--space-section-md);
+}
+
+.section-pad-lg {
+  padding-block: var(--space-section-lg);
+}
+
+.archon-container {
+  width: 100%;
+  margin-inline: auto;
+  padding-inline: var(--gutter-x);
+}
+
+/* Keyboard Skip-to-Content Accessibility Control */
+.skip-link {
+  position: fixed;
+  top: -100%;
+  left: 1rem;
+  z-index: 100;
+  padding: 0.65rem 1.1rem;
+  border-radius: var(--radius-sm);
+  background: var(--color-gold-signal);
+  color: var(--color-obsidian);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  transition: top var(--duration-fast) var(--ease-cinematic);
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* Mobile lightweight rendering safeguard — reduces GPU overdraw from blur & deep shadows */
+@media (max-width: 767px) {
+  .archon-surface-floating {
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.48);
+  }
+
+  .archon-surface-glass {
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+  }
+}
